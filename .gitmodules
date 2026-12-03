@@ -1,0 +1,6 @@
+[submodule "opencode/.upstream/robotics-team-skills"]
+	path = opencode/.upstream/robotics-team-skills
+	url = git@github.com:canonical/robotics-team-skills.git
+[submodule "opencode/.upstream/use-workshop-skill"]
+	path = opencode/.upstream/use-workshop-skill
+	url = https://github.com/canonical/use-workshop-skill.git
